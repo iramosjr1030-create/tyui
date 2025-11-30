@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Academic & Career Portfolio — Ismael Ramos</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Merriweather:wght@700;900&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg:#071133;
+      --card:#0b1a3a;
+      --accent:#ff8a00;
+      --muted:#9fb0d6;
+      --text:#ffffff;
+      --max:1100px;
+    }
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial; margin:0; color:var(--text);
+         background:linear-gradient(180deg,var(--bg),#0a1530);}
+    header{background:rgba(255,255,255,0.04);backdrop-filter: blur(6px);
+           border-bottom:1px solid rgba(255,255,255,0.03)}
+    .nav{max-width:var(--max);margin:0 auto;display:flex;align-items:center;gap:24px;padding:18px}
+    .brand{display:flex;align-items:center;gap:14px}
+    .logo{width:56px;height:56px;border-radius:10px;border:2px solid rgba(255,255,255,0.06);background:#0b1a3a}
+    nav a{color:var(--text);text-decoration:none;padding:8px 12px;border-radius:8px;font-weight:600}
+    nav a:hover, nav a.active{background:rgba(255,138,0,0.12);color:var(--accent)}
+    main{max-width:var(--max);margin:32px auto;padding:0 20px}
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:28px}
+    .card{background:rgba(255,255,255,0.02);border-radius:14px;padding:22px;
+          border:1px solid rgba(255,255,255,0.03)}
+    h2{font-family:Merriweather, serif;color:var(--accent)}
+    p.lead{color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+    .two-col{display:flex;gap:18px}
+    .col{flex:1}
+    .section{margin-top:20px}
+    .small{font-size:14px;color:var(--muted)}
+    footer{max-width:var(--max);margin:36px auto;padding:18px;color:var(--muted);font-size:13px}
+    @media (max-width:900px){.hero{grid-template-columns:1fr}.grid{grid-template-columns:1fr}}
+    .page{display:none}
+    .page.active{display:block}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;
+         background:var(--accent);color:#071133;font-weight:700;text-decoration:none}
+    .card-columns{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    @media (max-width:700px){.card-columns{grid-template-columns:1fr}}
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="nav">
+      <div class="brand">
+        <div class="logo"></div>
+        <div>
+          <div class="brand-title">Ismael Ramos — Academic Portfolio</div>
+          <div class="small">Major: Cybersecurity — A.A. candidate at Hillsborough Community College</div>
+        </div>
+      </div>
+
+      <nav style="margin-left:auto;display:flex;gap:6px">
+        <a href="#home" data-link class="active">Home</a>
+        <a href="#hcc" data-link>Academics — HCC</a>
+        <a href="#beyond" data-link>Academics — Beyond HCC</a>
+        <a href="#career" data-link>Future Career</a>
+        <a href="#emerging" data-link>Emerging Tech</a>
+        <a href="#works" data-link>Works Cited</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HOME -->
+    <section id="home" class="page active">
+      <div class="hero">
+        <div class="card">
+          <h2>Welcome</h2>
+          <p class="lead">Hello — this is my academic and career planning website.</p>
+
+          <div class="section">
+            <h3>Quick facts</h3>
+            <ul class="list small">
+              <li>Major: <strong>Cybersecurity</strong></li>
+              <li>HCC award goal: <strong>A.A. in Cybersecurity</strong></li>
+              <li>Focus areas: Cyber defense, forensics, secure development</li>
+            </ul>
+          </div>
+
+          <div class="section card-columns">
+            <div class="card small">
+              <h4>How to use this site</h4>
+              <ol>
+                <li>Use the navigation above.</li>
+                <li>Edit text in the HTML file.</li>
+                <li>Deploy on GitHub Pages.</li>
+              </ol>
+            </div>
+
+            <div class="card small">
+              <h4>Accessibility notes</h4>
+              <p class="small">High contrast, readable font sizes.</p>
+            </div>
+          </div>
+        </div>
+
+        <aside>
+          <div class="card">
+            <h3>Ismael Ramos Gonzalez</h3>
+            <p class="small">Student at Hillsborough Community College — Tampa, FL.</p>
+            <a class="btn" href="#hcc" data-link>Start: HCC Academics</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- HCC -->
+    <section id="hcc" class="page">
+      <div class="card">
+        <h2>Academics — HCC</h2>
+        <p class="lead"><strong>Cybersecurity (A.A.)</strong></p>
+
+        <div class="grid section">
+          <div class="card">
+            <h3>Degree / Certificate</h3>
+            <p class="small">The A.A. in Cybersecurity prepares students for transfer or entry-level security roles.</p>
+
+            <h4>Representative HCC Classes</h4>
+
+            <table class="small" style="width:100%;border-collapse:collapse;color:var(--muted)">
+              <tr><th>Semester</th><th>Course</th></tr>
+              <tr><td>1</td><td>CGS 1000 — Introduction to Computers</td></tr>
+              <tr><td>1</td><td>ENC 1101 — English Composition I</td></tr>
+              <tr><td>1</td><td>MAC 1147 — Precalculus</td></tr>
+
+              <tr><td>2</td><td>CGS 1540 — Database I</td></tr>
+              <tr><td>2</td><td>COP 1000 — Programming Logic</td></tr>
+              <tr><td>2</td><td>ENC 1102 — English Composition II</td></tr>
+
+              <tr><td>3</td><td>MAD 2104 — Discrete Math</td></tr>
+              <tr><td>3</td><td>PHY 1020C — Conceptual Physics</td></tr>
+              <tr><td>3</td><td>SPC 1608 — Public Speaking</td></tr>
+
+              <tr><td>4</td><td>STA 2023 — Statistics</td></tr>
+              <tr><td>4</td><td>Biology + Lab</td></tr>
+              <tr><td>4</td><td>Humanities Elective</td></tr>
+
+              <tr><td>5</td><td>Programming Elective</td></tr>
+              <tr><td>5</td><td>OOP Elective</td></tr>
+              <tr><td>5</td><td>History / Government</td></tr>
+
+              <tr><td>6</td><td>ECO 2013 — Macroeconomics</td></tr>
+              <tr><td>6</td><td>IDS 2891 — Connections</td></tr>
+            </table>
+          </div>
+
+          <div class="card">
+            <h3>Supporting Information</h3>
+            <p class="small">This section originally contained an image. It now contains text only.</p>
+          </div>
+        </div>
+
+        <div class="section">
+          <h3>Why this major?</h3>
+          <p class="small">Cybersecurity provides practical skills in threat detection, digital defense, and ethical problem solving.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- BEYOND HCC -->
+    <section id="beyond" class="page">
+      <div class="card">
+        <h2>Academics — Beyond HCC</h2>
+        <p class="lead">My goal is to transfer to the University of South Florida (USF) to complete a Bachelor's degree in Cybersecurity.</p>
+
+        <h3>USF — B.S. Cybersecurity</h3>
+        <p class="small">USF trains students in network defense, digital forensics, secure software development, and incident response.</p>
+
+        <div class="section">
+          <h4>Personal Statement</h4>
+          <p class="small">I am motivated to continue my education at USF to further develop cybersecurity expertise and participate in hands-on labs and competitions.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CAREER -->
+    <section id="career" class="page">
+      <div class="card">
+        <h2>Future Career</h2>
+        <p class="lead">Three positions that align with my major:</p>
+
+        <div class="grid section">
+          <div class="card">
+            <h3>Security Analyst — Cisco</h3>
+            <p class="small">Monitor networks, detect threats, and respond to security incidents.</p>
+          </div>
+
+          <div class="card">
+            <h3>Penetration Tester — CrowdStrike</h3>
+            <p class="small">Perform ethical hacking, assess vulnerabilities, and strengthen defenses.</p>
+          </div>
+
+          <div class="card">
+            <h3>Incident Responder — AWS</h3>
+            <p class="small">Respond to incidents, triage alerts, and deploy preventive controls.</p>
+          </div>
+        </div>
+
+        <div class="section">
+          <h3>Other relevant info</h3>
+          <p class="small">Recommended steps: certifications, CTF participation, internships, portfolio projects.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- EMERGING TECH -->
+    <section id="emerging" class="page">
+      <div class="card">
+        <h2>Emerging Technology — Zero Trust</h2>
+        <p class="lead"><strong>Zero Trust Architecture</strong> is a modern cybersecurity framework that validates every access request.</p>
+
+        <div class="two-col section">
+          <div class="col card">
+            <h3>About the technology</h3>
+            <p class="small">Zero Trust requires verification of all users and devices, regardless of location.</p>
+
+            <h4>Uses</h4>
+            <ul class="list small">
+              <li>Least-privilege access</li>
+              <li>Network segmentation</li>
+              <li>Continuous authentication</li>
+            </ul>
+
+            <h4>How I will use it</h4>
+            <p class="small">I will apply Zero Trust principles in labs and future cybersecurity roles.</p>
+          </div>
+
+          <aside class="col card">
+            <h3>Fit with career goals</h3>
+            <p class="small">Zero Trust is widely used in SOC, cloud, and enterprise environments.</p>
+
+            <h4>Why it interests me</h4>
+            <p class="small">It is practical, effective, and key to modern cyber defense.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORKS CITED -->
+    <section id="works" class="page">
+      <div class="card">
+        <h2>Works Cited</h2>
+        <ul class="list small">
+          <li>Hillsborough Community College — Cybersecurity program</li>
+          <li>USF — Cybersecurity program details</li>
+          <li>BLS — Cybersecurity occupational data</li>
+          <li>Zero Trust architecture industry reports</li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div style="max-width:var(--max);margin:0 auto;display:flex;
+                justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px">
+      <div>© Ismael Ramos — Academic Portfolio</div>
+      <div class="small">High-contrast design • Merriweather + Inter</div>
+    </div>
+  </footer>
+
+  <script>
+    const links = document.querySelectorAll('[data-link]');
+    const pages = document.querySelectorAll('.page');
+
+    function activatePage(id){
+      pages.forEach(p=>p.classList.remove('active'));
+      const el=document.getElementById(id);
+      if(el){el.classList.add('active'); window.scrollTo({top:0,behavior:'smooth'});}
+    }
+
+    links.forEach(a=>{
+      a.addEventListener('click',e=>{
+        e.preventDefault();
+        links.forEach(l=>l.classList.remove('active'));
+        a.classList.add('active');
+        activatePage(a.getAttribute('href').substring(1));
+      })
+    });
+
+    window.addEventListener('load',()=>{
+      const hash=location.hash.replace('#','');
+      if(hash) activatePage(hash);
+    });
+  </script>
+
+</body>
+</html>
